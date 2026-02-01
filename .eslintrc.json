@@ -1,0 +1,175 @@
+// {
+//   "extends": ["next/core-web-vitals", "next/typescript"]
+// }
+{
+  "parser": "@typescript-eslint/parser",
+  "extends": [
+    "eslint:recommended",
+    "plugin:@typescript-eslint/eslint-recommended",
+    "plugin:@typescript-eslint/recommended",
+    "plugin:react/recommended",
+    "plugin:react-hooks/recommended",
+    "plugin:jsx-a11y/recommended",
+    "plugin:import/errors",
+    "plugin:import/warnings",
+    "plugin:import/typescript",
+    "next",
+    "next/core-web-vitals",
+    "plugin:prettier/recommended"
+  ],
+  "plugins": [
+    "@typescript-eslint",
+    "react",
+    "react-hooks",
+    "jsx-a11y",
+    "import",
+    "prettier",
+    "unused-imports",
+    "simple-import-sort"
+  ],
+  "parserOptions": {
+    "ecmaVersion": 2020,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "rules": {
+    "prettier/prettier": [
+      "error",
+      {
+        "endOfLine": "auto",
+        "tabWidth": 4
+      }
+    ],
+    "react-hooks/rules-of-hooks": "error", // Checks rules of Hooks
+    "react-hooks/exhaustive-deps": "error",
+    "import/no-named-as-default": 0,
+    "import/newline-after-import": "warn",
+    "import/order": "off",
+    "import/extensions": "off",
+    "no-tabs": "off",
+    "no-console": "error",
+    "no-alert": "error",
+    "no-multiple-empty-lines": "warn",
+    "react/react-in-jsx-scope": "off",
+    "no-else-return": "error",
+    "no-eq-null": "error",
+    "no-extend-native": "off",
+    "no-implied-eval": "error",
+    "no-loop-func": "error",
+    "no-return-assign": "error",
+    "no-sequences": "error",
+    "no-use-before-define": "off",
+    "camelcase": "error",
+    "comma-spacing": "error",
+    "comma-style": "error",
+    "key-spacing": [
+      "error",
+      {
+        "beforeColon": false,
+        "afterColon": true
+      }
+    ],
+    "no-nested-ternary": "error",
+    "no-new-object": "error",
+    "no-spaced-func": "error",
+    "no-underscore-dangle": "off",
+    "one-var": [
+      "error",
+      "never"
+    ],
+    "padded-blocks": [
+      "error",
+      "never"
+    ],
+    "semi-spacing": [
+      "error",
+      {
+        "before": false,
+        "after": true
+      }
+    ],
+    "keyword-spacing": "error",
+    "space-before-blocks": "error",
+    "space-before-function-paren": [
+      "error",
+      {
+        "anonymous": "always",
+        "named": "never",
+        "asyncArrow": "always"
+      }
+    ],
+    "space-infix-ops": "error",
+    "class-methods-use-this": "off",
+    "object-shorthand": "warn",
+    "no-unused-vars": "warn",
+    "comma-dangle": "off",
+    "no-param-reassign": [
+      "error",
+      {
+        "props": false
+      }
+    ],
+    "operator-linebreak": "off",
+    "react/jsx-filename-extension": [
+      "warn",
+      {
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx"
+        ]
+      }
+    ],
+    "lines-around-directive": "off",
+    "linebreak-style": "off",
+    "react/jsx-indent": "off",
+    "react/jsx-indent-props": "off",
+    "import/no-cycle": "off",
+    "react/button-has-type": "off",
+    "react/require-default-props": "off",
+    "object-curly-newline": "off",
+    "jsx-a11y/anchor-is-valid": "off",
+    "react/jsx-wrap-multilines": "off",
+    "jsx-a11y/click-events-have-key-events": "off",
+    "jsx-a11y/no-static-element-interactions": "off",
+    "react/jsx-one-expression-per-line": "off",
+    "import/prefer-default-export": "off",
+    "import/no-extraneous-dependencies": "off",
+    "react/jsx-curly-newline": "off",
+    "arrow-body-style": "off",
+    "no-undef": "warn",
+    "no-empty": "off",
+    "unused-imports/no-unused-imports": "error",
+    "simple-import-sort/imports": "error",
+    "simple-import-sort/exports": "error"
+  },
+  "settings": {
+    "react": {
+      "version": "detect"
+    },
+    "import/resolver": {
+      "node": {
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx"
+        ]
+      }
+    }
+  },
+  "overrides": [
+    {
+      "files": [
+        "*.ts",
+        "*.tsx"
+      ],
+      "rules": {
+        "no-undef": "off"
+      }
+    }
+  ]
+}

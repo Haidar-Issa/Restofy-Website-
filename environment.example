@@ -1,0 +1,62 @@
+# ==============================================
+# Restofy Environment Configuration (Production)
+# ==============================================
+# Copy this file to .env and update the values
+# This configuration is for PRODUCTION deployment
+
+# ==============================================
+# Database Configuration
+# ==============================================
+# MongoDB root credentials for Docker
+MONGO_ROOT_USERNAME=admin
+MONGO_ROOT_PASSWORD=your-secure-password-here
+MONGO_DB_NAME=restofy
+
+# Database connection strings (Docker will use MONGODB_URI)
+MONGODB_URI=mongodb://admin:your-secure-password-here@mongodb:27017/restofy?authSource=admin
+MONGO_DB=mongodb://admin:your-secure-password-here@mongodb:27017/restofy?authSource=admin
+
+# ==============================================
+# NextAuth Configuration (REQUIRED)
+# ==============================================
+NEXTAUTH_SECRET=your-super-secret-32-character-key
+NEXTAUTH_URL=https://yourdomain.com
+
+# ==============================================
+# Domain Configuration (Production)
+# ==============================================
+DOMAIN=yourdomain.com
+
+# ==============================================
+# Stripe Configuration (REQUIRED for payments)
+# ==============================================
+STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_test_your_stripe_publishable_key
+STRIPE_WEBHOOKS_SECRET=whsec_your_webhook_secret
+STRIPE_WEBHOOK_SECRET=whsec_your_webhook_secret
+
+# ==============================================
+# Email Configuration (REQUIRED for notifications)
+# ==============================================
+EMAIL_SENDER=your-email@gmail.com
+EMAIL_PASSWORD=your-app-password
+
+# ==============================================
+# Application Configuration
+# ==============================================
+NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+NODE_ENV=production
+
+# ==============================================
+# Generate secure secrets using:
+# openssl rand -base64 32
+# ==============================================
+
+# ==============================================
+# NOTES:
+# - MONGODB_URI and MONGO_DB: Your code uses both, so both are included
+# - EMAIL_PASSWORD: Use app-specific password for Gmail/services
+# - STRIPE_WEBHOOK_SECRET vs STRIPE_WEBHOOKS_SECRET: Your code uses both variants
+# - All email features require EMAIL_SENDER and EMAIL_PASSWORD
+# - All payment features require all Stripe variables
+# ==============================================
